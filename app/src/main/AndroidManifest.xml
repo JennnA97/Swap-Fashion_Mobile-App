@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Needed to talk to Supabase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/icon_512"
+        android:label="Swap Fashion"
+        android:roundIcon="@mipmap/icon_512"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SwapFashion"
+        tools:targetApi="31">
+
+        <!-- Sign-in screen = the first screen of the app -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Google sign-in comes back to the app through this link -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="swapfashion" android:host="login-callback" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".CategoryActivity" android:exported="false" />
+        <activity android:name=".ItemDetailsActivity" android:exported="false" />
+        <activity android:name=".CartActivity" android:exported="false" />
+        <activity android:name=".CheckoutActivity" android:exported="false" />
+        <activity android:name=".InboxActivity" android:exported="false" />
+        <activity android:name=".ChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".AddListingActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".FeedbackActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".OrdersActivity" android:exported="false" />
+        <activity android:name=".BidsActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminLoginActivity" android:exported="false" />
+        <activity android:name=".AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".AdminUsersActivity" android:exported="false" />
+        <activity android:name=".AdminItemsActivity" android:exported="false" />
+        <activity android:name=".AdminCategoriesActivity" android:exported="false" />
+        <activity android:name=".AdminFeedbackActivity" android:exported="false" />
+        <activity android:name=".MyItemsActivity" android:exported="false" />
+    </application>
+</manifest>

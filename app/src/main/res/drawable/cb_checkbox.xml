@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White box with a red border, red tick when checked (like .remember-me on the website) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/cb_on" />
+    <item android:drawable="@drawable/cb_off" />
+</selector>

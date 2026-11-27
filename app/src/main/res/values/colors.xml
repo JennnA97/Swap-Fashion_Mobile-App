@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red_primary">#A51C10</color>
+    <color name="red_main">#B3222A</color>
+    <color name="red_dark">#8A141C</color>
+    <color name="pink_bg">#F6EDED</color>
+    <color name="pink_light">#FBE9EA</color>
+    <color name="pink_img">#F8E1E3</color>
+    <color name="pink_unread">#FDF5F5</color>
+    <color name="border">#F0D4D7</color>
+    <color name="text_dark">#2A1517</color>
+    <color name="text_muted">#8A7F80</color>
+    <color name="text_soft">#5A3A3D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="star">#E8A100</color>
+    <color name="declined">#C81F1F</color>
+</resources>

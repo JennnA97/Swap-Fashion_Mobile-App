@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White shirt with a swap arrow, kept inside the 66dp safe zone of an adaptive icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="2.2" android:scaleY="2.2" android:translateX="27.6" android:translateY="27.6">
+        <path android:fillColor="#FFFFFF" android:pathData="M16,3L12,5 8,3 2,6 4,11 7,10 7,21 17,21 17,10 20,11 22,6z"/>
+        <!-- two little swap arrows on the shirt -->
+        <path android:fillColor="#A51C10" android:pathData="M9,11.3h5v-1.3l2.2,2 -2.2,2v-1.3h-5z"/>
+        <path android:fillColor="#A51C10" android:pathData="M15,15.5h-5v-1.3l-2.2,2 2.2,2v-1.3h5z"/>
+    </group>
+</vector>
